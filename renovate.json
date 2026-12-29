@@ -20,7 +20,7 @@
   "ignoreDeps": [
   ],
   "schedule": [
-    "* 16-20 * * 4"
+    "* 12-21 * * 4"
   ],
   "assignees" : [
     "camaeel"
