@@ -7,7 +7,7 @@ ARG PACKER_VERSION=1.16.3
 # renovate: datasource=github-releases depName=opentofu packageName=opentofu/opentofu
 ARG TOFU_VERSION=1.13.14
 # renovate: datasource=github-releases depName=terragrunt packageName=gruntwork-io/terragrunt
-ARG TERRAGRUNT_VERSION=1.1.6
+ARG TERRAGRUNT_VERSION=1.2.4
 # renovate: datasource=github-releases depName=talosctl packageName=siderolabs/talos
 ARG TALOS_VERSION=1.15.0
 
